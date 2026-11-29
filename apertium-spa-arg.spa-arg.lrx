@@ -138,7 +138,7 @@
   </rule>
   <!-- recullir -->
   
-  <rule>
+  <rule weight="0.1">
     <match lemma="arreglar"><select lemma="apanyar"/></match>
   </rule>
   <!-- acotraciar -->
@@ -173,6 +173,48 @@
       <select lemma="energía" tags="n.*"/>
     </match>
   </rule>
+
+  <rule><match lemma="afanar" tags="vblex.*"><select lemma="tramenar"/></match></rule>
+  <rule><match lemma="AVE" tags="n.*"><select lemma="AVE"/></match></rule>
+  <rule><match lemma="ayuntamiento" tags="n.*"><select lemma="concello"/></match></rule>
+  <rule><match lemma="conocimiento" tags="n.*"><select lemma="conoixencia"/></match></rule>
+  <rule><match lemma="cuadra" tags="n.*"><select lemma="cuadra"/></match></rule>
+  <rule><match lemma="desbordar" tags="vblex.*"><select lemma="sobreixer"/></match></rule>
+  <rule><match lemma="ensordecer" tags="vblex.*"><select lemma="ixordar"/></match></rule>
+  <rule><match lemma="enterrar" tags="vblex.*"><select lemma="enronar"/></match></rule>
+  <rule><match lemma="escaso" tags="adj.*"><select lemma="escaso"/></match></rule>
+  <rule><match lemma="heredero" tags="n.*"><select lemma="hereu"/></match></rule>
+  <rule><match lemma="hilera" tags="n.*"><select lemma="filera"/></match></rule>
+  <rule><match lemma="picar" tags="vblex.*"><select lemma="fizar"/></match></rule>
+  <rule><match lemma="pisar" tags="vblex.*"><select lemma="chafar"/></match></rule>
+  <rule><match lemma="ratón" tags="n.*"><select lemma="rato"/></match></rule>
+  <rule><match lemma="resarcir" tags="vblex.*"><select lemma="resarcir"/></match></rule>
+  <rule><match lemma="reunir" tags="vblex.*"><select lemma="reunir"/></match></rule>
+  <rule><match lemma="serio" tags="adj.*"><select lemma="serioso"/></match></rule>
+  <rule><match lemma="suscripción" tags="n.*"><select lemma="conduta"/></match></rule>
+  <rule weight="0.1"><match lemma="figurar" tags="vblex.*"><select lemma="figurar"/></match></rule>
+  <rule weight="1.0"><match lemma="me" tags="prn.*"/><match lemma="figurar" tags="vblex.*.p1.sg"><select lemma="entrefilar"/></match></rule>
+  <rule weight="1.0"><match lemma="te" tags="prn.*"/><match lemma="figurar" tags="vblex.*.p2.sg"><select lemma="entrefilar"/></match></rule>
+  <rule weight="1.0"><match lemma="se" tags="prn.*"/><match lemma="figurar" tags="vblex.*.p3.sg"><select lemma="entrefilar"/></match></rule>
+  <rule weight="1.0"><match lemma="nos" tags="prn.*"/><match lemma="figurar" tags="vblex.*.p1.pl"><select lemma="entrefilar"/></match></rule>
+  <rule weight="1.0"><match lemma="os" tags="prn.*"/><match lemma="figurar" tags="vblex.*.p2.pl"><select lemma="entrefilar"/></match></rule>
+  <rule weight="1.0"><match lemma="se" tags="prn.*"/><match lemma="figurar" tags="vblex.*.p3.pl"><select lemma="entrefilar"/></match></rule>
+  <rule><match lemma="corte" tags="n.m.*"><select lemma="tallo"/></match></rule>
+  <rule weight="1.0"><match tags="det.*.m.*"/><match lemma="corte" tags="n.mf.*"><select lemma="tallo"/></match></rule>
+  <rule weight="1.0"><match tags="det.*.m.*"/><match tags="adj.*"/><match lemma="corte" tags="n.mf.*"><select lemma="tallo"/></match></rule>
+  <rule><match lemma="corte" tags="n.f.*"><select lemma="corte"/></match></rule>
+  <rule weight="1.0"><match tags="det.*.f.*"/><match lemma="corte" tags="n.mf.*"><select lemma="corte"/></match></rule>
+  <rule weight="1.0"><match tags="det.*.f.*"/><match tags="adj.*"/><match lemma="corte" tags="n.mf.*"><select lemma="corte"/></match></rule>
+  <rule weight="0.1"><match lemma="corte" tags="n.mf.*"><select lemma="corte"/></match></rule>
+  <rule weight="0.1"><match lemma="arreglado" tags="adj.*"><select lemma="apanyau"/></match></rule>
+  <rule weight="1.0"><match lemma="bien" tags="adv"/><match lemma="arreglado" tags="adj.*"><select lemma="farchau"/></match></rule>
+  <rule weight="1.0"><match lemma="bien" tags="preadv"/><match lemma="arreglado" tags="adj.*"><select lemma="farchau"/></match></rule>
+  <rule weight="1.0"><match lemma="mal" tags="adv"/><match lemma="arreglado" tags="adj.*"><select lemma="farchau"/></match></rule>
+  <rule weight="1.0"><match lemma="mal" tags="preadv"/><match lemma="arreglado" tags="adj.*"><select lemma="farchau"/></match></rule>
+  <rule weight="1.0"><match lemma="bien" tags="adv"/><match lemma="arreglar" tags="vblex.pp.*"><select lemma="farchar"/></match></rule>
+  <rule weight="1.0"><match lemma="bien" tags="preadv"/><match lemma="arreglar" tags="vblex.pp.*"><select lemma="farchar"/></match></rule>
+  <rule weight="1.0"><match lemma="mal" tags="adv"/><match lemma="arreglar" tags="vblex.pp.*"><select lemma="farchar"/></match></rule>
+  <rule weight="1.0"><match lemma="mal" tags="preadv"/><match lemma="arreglar" tags="vblex.pp.*"><select lemma="farchar"/></match></rule>
 </rules>
 
 <!-- 

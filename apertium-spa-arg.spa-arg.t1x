@@ -286,6 +286,9 @@
     <!-- masculine saint title before a personal name only. -->
     <def-cat n="saint_title_m_sg"><cat-item lemma="santo" tags="adj.m.sg"/><cat-item lemma="santo" tags="n.m.sg"/></def-cat>
     <def-cat n="saint_person"><cat-item tags="np.ant"/><cat-item tags="np.ant.*"/></def-cat>
+
+<def-cat n="handaxe_defdet"><cat-item tags="det.def.*"/></def-cat>
+<def-cat n="handaxe_ctx"><cat-item lemma="hacha# de mano" tags="n.f.sg"/></def-cat>
 </section-def-cats>
 
   <section-def-attrs>
@@ -618,6 +621,24 @@
 
   
 <def-list n="sup_ar_analytic_lemmas">
+<list-item v="belicoso"/>
+<list-item v="carnivoro"/>
+<list-item v="comprimiu"/>
+<list-item v="cretino"/>
+<list-item v="cuadrilatero"/>
+<list-item v="cuerdo"/>
+<list-item v="cutanio"/>
+<list-item v="feraz"/>
+<list-item v="lempedo"/>
+<list-item v="luctuoso"/>
+<list-item v="meloso"/>
+<list-item v="nefando"/>
+<list-item v="suspicaz"/>
+<list-item v="trafegau"/>
+<list-item v="veterano"/>
+<list-item v="afectau"/>
+<list-item v="limitau"/>
+  <list-item v="capín"/>
   <list-item v="accesible"/>
   <list-item v="adverso"/>
   <list-item v="aerio"/>
@@ -721,7 +742,7 @@
   <list-item v="favorito"/>
   <list-item v="ferrio"/>
   <list-item v="figurativo"/>
-  <list-item v="fluido"/>
+  <list-item v="fluyiu"/>
   <list-item v="fosco"/>
   <list-item v="franco"/>
   <list-item v="fresco"/>
@@ -796,7 +817,7 @@
   <list-item v="monotono"/>
   <list-item v="multiple"/>
   <list-item v="mutuo"/>
-  <list-item v="móvil"/>
+  <list-item v="móbil"/>
   <list-item v="nativo"/>
   <list-item v="nefasto"/>
   <list-item v="negativo"/>
@@ -854,7 +875,7 @@
   <list-item v="sereno"/>
   <list-item v="significativo"/>
   <list-item v="simpatico"/>
-  <list-item v="soberano"/>
+  <list-item v="sobirano"/>
   <list-item v="soliu"/>
   <list-item v="solo"/>
   <list-item v="subchectivo"/>
@@ -885,6 +906,8 @@
   <list-item v="áchil"/>
 </def-list>
 <def-list n="sup_ar_positive_mf_lemmas">
+<list-item v="feraz"/>
+<list-item v="suspicaz"/>
   <list-item v="accesible"/>
   <list-item v="azul"/>
   <list-item v="celebre"/>
@@ -912,7 +935,7 @@
   <list-item v="irreprensible"/>
   <list-item v="lamentable"/>
   <list-item v="multiple"/>
-  <list-item v="móvil"/>
+  <list-item v="móbil"/>
   <list-item v="notable"/>
   <list-item v="portátil"/>
   <list-item v="radical"/>
@@ -3151,6 +3174,32 @@
   </section-def-macros>
 
   <section-rules>
+    <rule comment="Restore feminine article before estraleta;Spanish el hacha is feminine">
+      <pattern>
+        <pattern-item n="handaxe_defdet"/>
+        <pattern-item n="handaxe_ctx"/>
+      </pattern>
+      <action>
+        <let>
+          <clip pos="1" side="tl" part="gen"/>
+          <lit-tag v="f"/>
+        </let>
+        <out>
+          <lu>
+            <clip pos="1" side="tl" part="whole"/>
+          </lu>
+          <b pos="1"/>
+          <lu>
+            <clip pos="2" side="tl" part="lemh"/>
+            <clip pos="2" side="tl" part="a_nom"/>
+            <clip pos="2" side="tl" part="gen"/>
+            <clip pos="2" side="tl" part="nbr"/>
+            <clip pos="2" side="tl" part="lemq"/>
+          </lu>
+        </out>
+      </action>
+    </rule>
+
     <!-- Santo Francisco -> Sant Francisco. -->
     <rule><pattern><pattern-item n="saint_title_m_sg"/><pattern-item n="saint_person"/></pattern>
       <action>

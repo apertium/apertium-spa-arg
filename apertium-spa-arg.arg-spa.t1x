@@ -214,7 +214,17 @@
       <cat-item tags="sent"/>
     </def-cat>
 
-  </section-def-cats>
+  
+<def-cat n="adubir_ctx"><cat-item lemma="adubir" tags="vblex.*"/></def-cat>
+<def-cat n="adubir_inf_ctx"><cat-item lemma="adubir" tags="vblex.inf"/></def-cat>
+<def-cat n="adubir_pp_ctx"><cat-item lemma="adubir" tags="vblex.pp.*"/></def-cat>
+<def-cat n="adubir_refenc_ctx"><cat-item lemma="me" tags="prn.enc.*"/><cat-item lemma="te" tags="prn.enc.*"/><cat-item lemma="se" tags="prn.enc.*"/><cat-item lemma="nos" tags="prn.enc.*"/><cat-item lemma="tos" tags="prn.enc.*"/></def-cat>
+
+<def-cat n="handaxe_defdet"><cat-item tags="det.def.*"/></def-cat>
+<def-cat n="estraleta_ctx"><cat-item lemma="estraleta" tags="n.f.sg"/></def-cat>
+
+
+</section-def-cats>
 
   <section-def-attrs>
 
@@ -513,6 +523,446 @@
   
     <!-- Target superlatives unavailable in the current monolingual dictionary. -->
     <def-list n="sup_analytic">
+<list-item v="abrazado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="abrazado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="abrazado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="abrazado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="abstemio&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="abstemio&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="abstemio&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="abstemio&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="absuelto&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="absuelto&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="absuelto&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="absuelto&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="achocolatado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="achocolatado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="achocolatado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="achocolatado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="acolchado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="acolchado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="acolchado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="acolchado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="acostado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="acostado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="acostado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="acostado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="acristalado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="acristalado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="acristalado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="acristalado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="adinerado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="adinerado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="adinerado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="adinerado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="adjunto&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="adjunto&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="adjunto&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="adjunto&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="adulto&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="adulto&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="adulto&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="adulto&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="aflautado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="aflautado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="aflautado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="aflautado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="agarrado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="agarrado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="agarrado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="agarrado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="alado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="alado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="alado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="alado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="antojadizo&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="antojadizo&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="antojadizo&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="antojadizo&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="apaisado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="apaisado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="apaisado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="apaisado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="apenado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="apenado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="apenado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="apenado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="apizarrado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="apizarrado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="apizarrado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="apizarrado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="apoltronado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="apoltronado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="apoltronado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="apoltronado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="argentado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="argentado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="argentado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="argentado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="arracimado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="arracimado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="arracimado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="arracimado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="aventajado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="aventajado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="aventajado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="aventajado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="benemérito&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="benemérito&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="benemérito&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="benemérito&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="cambiado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="cambiado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="cambiado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="cambiado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="cargado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="cargado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="cargado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="cargado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="carnoso&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="carnoso&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="carnoso&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="carnoso&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="cascado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="cascado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="cascado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="cascado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="chapado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="chapado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="chapado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="chapado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="chato&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="chato&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="chato&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="chato&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="chico&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="chico&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="chico&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="chico&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="cifrado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="cifrado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="cifrado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="cifrado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="confiado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="confiado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="confiado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="confiado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="considerado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="considerado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="considerado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="considerado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="contado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="contado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="contado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="contado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="convicto&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="convicto&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="convicto&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="convicto&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="copto&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="copto&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="copto&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="copto&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="correoso&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="correoso&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="correoso&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="correoso&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="cuitado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="cuitado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="cuitado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="cuitado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="damnificado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="damnificado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="damnificado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="damnificado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="desasado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="desasado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="desasado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="desasado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="desatado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="desatado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="desatado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="desatado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="desatinado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="desatinado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="desatinado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="desatinado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="desfigurado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="desfigurado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="desfigurado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="desfigurado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="desocupado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="desocupado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="desocupado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="desocupado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="destrozado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="destrozado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="destrozado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="destrozado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="desvelado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="desvelado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="desvelado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="desvelado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="desviado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="desviado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="desviado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="desviado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="determinado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="determinado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="determinado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="determinado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="disputador&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="disputador&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="disputador&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="disputador&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="disuelto&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="disuelto&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="disuelto&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="disuelto&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="entendido&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="entendido&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="entendido&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="entendido&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="fantasioso&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="fantasioso&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="fantasioso&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="fantasioso&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="fastidiado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="fastidiado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="fastidiado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="fastidiado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="fausto&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="fausto&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="fausto&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="fausto&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="huero&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="huero&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="huero&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="huero&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="impedido&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="impedido&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="impedido&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="impedido&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="impensado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="impensado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="impensado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="impensado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="impertérrito&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="impertérrito&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="impertérrito&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="impertérrito&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="inanimado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="inanimado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="inanimado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="inanimado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="incauto&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="incauto&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="incauto&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="incauto&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="incorrupto&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="incorrupto&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="incorrupto&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="incorrupto&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="indigesto&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="indigesto&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="indigesto&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="indigesto&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="indómito&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="indómito&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="indómito&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="indómito&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="inexplorado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="inexplorado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="inexplorado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="inexplorado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="jaspeado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="jaspeado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="jaspeado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="jaspeado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="jubilado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="jubilado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="jubilado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="jubilado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="labrado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="labrado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="labrado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="labrado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="levantado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="levantado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="levantado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="levantado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="lujurioso&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="lujurioso&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="lujurioso&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="lujurioso&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="malhablado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="malhablado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="malhablado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="malhablado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="malparado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="malparado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="malparado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="malparado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="maltrecho&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="maltrecho&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="maltrecho&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="maltrecho&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="mamado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="mamado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="mamado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="mamado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="maniático&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="maniático&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="maniático&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="maniático&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="mediato&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="mediato&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="mediato&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="mediato&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="melancólico&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="melancólico&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="melancólico&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="melancólico&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="metido&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="metido&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="metido&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="metido&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="mohoso&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="mohoso&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="mohoso&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="mohoso&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="nombrado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="nombrado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="nombrado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="nombrado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="nonato&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="nonato&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="nonato&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="nonato&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="oclusivo&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="oclusivo&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="oclusivo&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="oclusivo&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="opulento&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="opulento&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="opulento&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="opulento&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="ortopédico&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="ortopédico&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="ortopédico&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="ortopédico&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="polígloto&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="polígloto&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="polígloto&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="polígloto&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="prefabricado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="prefabricado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="prefabricado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="prefabricado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="prestado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="prestado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="prestado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="prestado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="primogénito&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="primogénito&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="primogénito&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="primogénito&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="quisquilloso&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="quisquilloso&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="quisquilloso&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="quisquilloso&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="radiado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="radiado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="radiado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="radiado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="remilgado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="remilgado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="remilgado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="remilgado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="rendido&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="rendido&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="rendido&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="rendido&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="retraído&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="retraído&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="retraído&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="retraído&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="ribereño&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="ribereño&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="ribereño&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="ribereño&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="rociado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="rociado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="rociado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="rociado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="salitroso&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="salitroso&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="salitroso&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="salitroso&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="sonado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="sonado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="sonado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="sonado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="soso&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="soso&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="soso&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="soso&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="suavizado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="suavizado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="suavizado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="suavizado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="supino&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="supino&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="supino&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="supino&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="tartajoso&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="tartajoso&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="tartajoso&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="tartajoso&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="timorato&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="timorato&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="timorato&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="timorato&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="truculento&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="truculento&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="truculento&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="truculento&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="turulato&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="turulato&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="turulato&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="turulato&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="yesoso&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="yesoso&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="yesoso&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="yesoso&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="ínclito&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="ínclito&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="ínclito&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="ínclito&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="cambiario&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="cambiario&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="cambiario&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="cambiario&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="dorado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="dorado&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="dorado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="dorado&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="ecuatoriano&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="ecuatoriano&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="ecuatoriano&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="ecuatoriano&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="uterino&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="uterino&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="uterino&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="uterino&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="venezolano&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="venezolano&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="venezolano&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="venezolano&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+      <list-item v="arrogante&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+      <list-item v="arrogante&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+      <list-item v="arrogante&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+      <list-item v="arrogante&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
       <list-item v="acorde&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
       <list-item v="acorde&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
       <list-item v="acorde&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
@@ -645,6 +1095,10 @@
       <list-item v="español&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
 </def-list>
     <def-list n="sup_positive_mf">
+      <list-item v="arrogante&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+      <list-item v="arrogante&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+      <list-item v="arrogante&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+      <list-item v="arrogante&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
       <list-item v="acorde&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
       <list-item v="acorde&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
       <list-item v="acorde&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
@@ -3101,6 +3555,1369 @@
   </section-def-macros>
 
   <section-rules>
+    <rule comment="Definite article before singular hacha de mano;avoid inherited uppercase La→EL postgeneration">
+      <pattern>
+        <pattern-item n="handaxe_defdet"/>
+        <pattern-item n="estraleta_ctx"/>
+      </pattern>
+      <action>
+        <let>
+          <clip pos="1" side="tl" part="gen"/>
+          <lit-tag v="m"/>
+        </let>
+        <out>
+          <lu>
+            <clip pos="1" side="tl" part="whole"/>
+          </lu>
+          <b pos="1"/>
+          <lu>
+            <clip pos="2" side="tl" part="lemh"/>
+            <clip pos="2" side="tl" part="a_nom"/>
+            <clip pos="2" side="tl" part="gen"/>
+            <clip pos="2" side="tl" part="nbr"/>
+            <clip pos="2" side="tl" part="lemq"/>
+          </lu>
+        </out>
+      </action>
+    </rule>
+    
+    
+    
+
+    <rule comment="Reflexive adubir-se a + infinitive:conseguir;retain non-reflexive objects">
+      <pattern>
+        <pattern-item n="prnproref"/>
+        <pattern-item n="adubir_ctx"/>
+        <pattern-item n="a"/>
+        <pattern-item n="inf"/>
+      </pattern>
+      <action>
+        <choose>
+          <when>
+            <test>
+              <and>
+                <equal>
+                  <clip pos="1" side="sl" part="persona"/>
+                  <clip pos="2" side="sl" part="persona"/>
+                </equal>
+                <or>
+                  <equal>
+                    <clip pos="1" side="sl" part="nbr"/>
+                    <clip pos="2" side="sl" part="nbr"/>
+                  </equal>
+                  <equal>
+                    <clip pos="1" side="sl" part="nbr"/>
+                    <lit-tag v="sp"/>
+                  </equal>
+                </or>
+              </and>
+            </test>
+            <out>
+              <lu>
+                <get-case-from pos="1">
+                  <clip pos="2" side="tl" part="lemh"/>
+                </get-case-from>
+                <clip pos="2" side="tl" part="a_verb"/>
+                <clip pos="2" side="tl" part="temps"/>
+                <clip pos="2" side="tl" part="persona"/>
+                <clip pos="2" side="tl" part="gen"/>
+                <clip pos="2" side="tl" part="nbr"/>
+                <clip pos="2" side="tl" part="lemq"/>
+              </lu>
+              <b pos="2"/>
+              <lu>
+                <clip pos="4" side="tl" part="lemh"/>
+                <clip pos="4" side="tl" part="a_verb"/>
+                <clip pos="4" side="tl" part="temps"/>
+                <clip pos="4" side="tl" part="persona"/>
+                <clip pos="4" side="tl" part="gen"/>
+                <clip pos="4" side="tl" part="nbr"/>
+                <clip pos="4" side="tl" part="lemq"/>
+              </lu>
+            </out>
+          </when>
+          <otherwise>
+            <out>
+              <lu>
+                <clip pos="1" side="tl" part="whole"/>
+              </lu>
+              <b pos="1"/>
+            </out>
+            <out>
+              <lu>
+                <clip pos="2" side="tl" part="lemh"/>
+                <clip pos="2" side="tl" part="a_verb"/>
+                <clip pos="2" side="tl" part="temps"/>
+                <clip pos="2" side="tl" part="persona"/>
+                <clip pos="2" side="tl" part="gen"/>
+                <clip pos="2" side="tl" part="nbr"/>
+                <clip pos="2" side="tl" part="lemq"/>
+              </lu>
+              <b pos="2"/>
+              <lu>
+                <clip pos="4" side="tl" part="lemh"/>
+                <clip pos="4" side="tl" part="a_verb"/>
+                <clip pos="4" side="tl" part="temps"/>
+                <clip pos="4" side="tl" part="persona"/>
+                <clip pos="4" side="tl" part="gen"/>
+                <clip pos="4" side="tl" part="nbr"/>
+                <clip pos="4" side="tl" part="lemq"/>
+              </lu>
+            </out>
+          </otherwise>
+        </choose>
+      </action>
+    </rule>
+    <rule comment="Infinitival adubir-se a:conseguir without reflexive enclitic">
+      <pattern>
+        <pattern-item n="adubir_inf_ctx"/>
+        <pattern-item n="adubir_refenc_ctx"/>
+        <pattern-item n="a"/>
+        <pattern-item n="inf"/>
+      </pattern>
+      <action>
+        <out>
+          <lu>
+            <clip pos="1" side="tl" part="lemh"/>
+            <clip pos="1" side="tl" part="a_verb"/>
+            <clip pos="1" side="tl" part="temps"/>
+            <clip pos="1" side="tl" part="persona"/>
+            <clip pos="1" side="tl" part="gen"/>
+            <clip pos="1" side="tl" part="nbr"/>
+            <clip pos="1" side="tl" part="lemq"/>
+          </lu>
+          <b pos="2"/>
+          <lu>
+            <clip pos="4" side="tl" part="lemh"/>
+            <clip pos="4" side="tl" part="a_verb"/>
+            <clip pos="4" side="tl" part="temps"/>
+            <clip pos="4" side="tl" part="persona"/>
+            <clip pos="4" side="tl" part="gen"/>
+            <clip pos="4" side="tl" part="nbr"/>
+            <clip pos="4" side="tl" part="lemq"/>
+          </lu>
+        </out>
+      </action>
+    </rule>
+    <rule comment="Reflexive adubir-se a + infinitive:conseguir;retain non-reflexive objects">
+      <pattern>
+        <pattern-item n="prnproref"/>
+        <pattern-item n="adubir_ctx"/>
+        <pattern-item n="a"/>
+        <pattern-item n="inf"/>
+        <pattern-item n="prnenc"/>
+      </pattern>
+      <action>
+        <choose>
+          <when>
+            <test>
+              <and>
+                <equal>
+                  <clip pos="1" side="sl" part="persona"/>
+                  <clip pos="2" side="sl" part="persona"/>
+                </equal>
+                <or>
+                  <equal>
+                    <clip pos="1" side="sl" part="nbr"/>
+                    <clip pos="2" side="sl" part="nbr"/>
+                  </equal>
+                  <equal>
+                    <clip pos="1" side="sl" part="nbr"/>
+                    <lit-tag v="sp"/>
+                  </equal>
+                </or>
+              </and>
+            </test>
+            <out>
+              <lu>
+                <get-case-from pos="1">
+                  <clip pos="2" side="tl" part="lemh"/>
+                </get-case-from>
+                <clip pos="2" side="tl" part="a_verb"/>
+                <clip pos="2" side="tl" part="temps"/>
+                <clip pos="2" side="tl" part="persona"/>
+                <clip pos="2" side="tl" part="gen"/>
+                <clip pos="2" side="tl" part="nbr"/>
+                <clip pos="2" side="tl" part="lemq"/>
+              </lu>
+              <b pos="2"/>
+            </out>
+            <call-macro n="f_outverb2">
+              <with-param pos="4"/>
+              <with-param pos="5"/>
+            </call-macro>
+          </when>
+          <otherwise>
+            <out>
+              <lu>
+                <clip pos="1" side="tl" part="whole"/>
+              </lu>
+              <b pos="1"/>
+            </out>
+            <out>
+              <lu>
+                <clip pos="2" side="tl" part="lemh"/>
+                <clip pos="2" side="tl" part="a_verb"/>
+                <clip pos="2" side="tl" part="temps"/>
+                <clip pos="2" side="tl" part="persona"/>
+                <clip pos="2" side="tl" part="gen"/>
+                <clip pos="2" side="tl" part="nbr"/>
+                <clip pos="2" side="tl" part="lemq"/>
+              </lu>
+              <b pos="2"/>
+            </out>
+            <call-macro n="f_outverb2">
+              <with-param pos="4"/>
+              <with-param pos="5"/>
+            </call-macro>
+          </otherwise>
+        </choose>
+      </action>
+    </rule>
+    <rule comment="Infinitival adubir-se a:conseguir without reflexive enclitic">
+      <pattern>
+        <pattern-item n="adubir_inf_ctx"/>
+        <pattern-item n="adubir_refenc_ctx"/>
+        <pattern-item n="a"/>
+        <pattern-item n="inf"/>
+        <pattern-item n="prnenc"/>
+      </pattern>
+      <action>
+        <out>
+          <lu>
+            <clip pos="1" side="tl" part="lemh"/>
+            <clip pos="1" side="tl" part="a_verb"/>
+            <clip pos="1" side="tl" part="temps"/>
+            <clip pos="1" side="tl" part="persona"/>
+            <clip pos="1" side="tl" part="gen"/>
+            <clip pos="1" side="tl" part="nbr"/>
+            <clip pos="1" side="tl" part="lemq"/>
+          </lu>
+          <b pos="2"/>
+        </out>
+        <call-macro n="f_outverb2">
+          <with-param pos="4"/>
+          <with-param pos="5"/>
+        </call-macro>
+      </action>
+    </rule>
+    <rule comment="Reflexive adubir-se a + infinitive:conseguir;retain non-reflexive objects">
+      <pattern>
+        <pattern-item n="prnproref"/>
+        <pattern-item n="adubir_ctx"/>
+        <pattern-item n="a"/>
+        <pattern-item n="inf"/>
+        <pattern-item n="prnenc"/>
+        <pattern-item n="prnenc"/>
+      </pattern>
+      <action>
+        <choose>
+          <when>
+            <test>
+              <and>
+                <equal>
+                  <clip pos="1" side="sl" part="persona"/>
+                  <clip pos="2" side="sl" part="persona"/>
+                </equal>
+                <or>
+                  <equal>
+                    <clip pos="1" side="sl" part="nbr"/>
+                    <clip pos="2" side="sl" part="nbr"/>
+                  </equal>
+                  <equal>
+                    <clip pos="1" side="sl" part="nbr"/>
+                    <lit-tag v="sp"/>
+                  </equal>
+                </or>
+              </and>
+            </test>
+            <out>
+              <lu>
+                <get-case-from pos="1">
+                  <clip pos="2" side="tl" part="lemh"/>
+                </get-case-from>
+                <clip pos="2" side="tl" part="a_verb"/>
+                <clip pos="2" side="tl" part="temps"/>
+                <clip pos="2" side="tl" part="persona"/>
+                <clip pos="2" side="tl" part="gen"/>
+                <clip pos="2" side="tl" part="nbr"/>
+                <clip pos="2" side="tl" part="lemq"/>
+              </lu>
+              <b pos="2"/>
+            </out>
+            <call-macro n="f_outverb3">
+              <with-param pos="4"/>
+              <with-param pos="5"/>
+              <with-param pos="6"/>
+            </call-macro>
+          </when>
+          <otherwise>
+            <out>
+              <lu>
+                <clip pos="1" side="tl" part="whole"/>
+              </lu>
+              <b pos="1"/>
+            </out>
+            <out>
+              <lu>
+                <clip pos="2" side="tl" part="lemh"/>
+                <clip pos="2" side="tl" part="a_verb"/>
+                <clip pos="2" side="tl" part="temps"/>
+                <clip pos="2" side="tl" part="persona"/>
+                <clip pos="2" side="tl" part="gen"/>
+                <clip pos="2" side="tl" part="nbr"/>
+                <clip pos="2" side="tl" part="lemq"/>
+              </lu>
+              <b pos="2"/>
+            </out>
+            <call-macro n="f_outverb3">
+              <with-param pos="4"/>
+              <with-param pos="5"/>
+              <with-param pos="6"/>
+            </call-macro>
+          </otherwise>
+        </choose>
+      </action>
+    </rule>
+    <rule comment="Infinitival adubir-se a:conseguir without reflexive enclitic">
+      <pattern>
+        <pattern-item n="adubir_inf_ctx"/>
+        <pattern-item n="adubir_refenc_ctx"/>
+        <pattern-item n="a"/>
+        <pattern-item n="inf"/>
+        <pattern-item n="prnenc"/>
+        <pattern-item n="prnenc"/>
+      </pattern>
+      <action>
+        <out>
+          <lu>
+            <clip pos="1" side="tl" part="lemh"/>
+            <clip pos="1" side="tl" part="a_verb"/>
+            <clip pos="1" side="tl" part="temps"/>
+            <clip pos="1" side="tl" part="persona"/>
+            <clip pos="1" side="tl" part="gen"/>
+            <clip pos="1" side="tl" part="nbr"/>
+            <clip pos="1" side="tl" part="lemq"/>
+          </lu>
+          <b pos="2"/>
+        </out>
+        <call-macro n="f_outverb3">
+          <with-param pos="4"/>
+          <with-param pos="5"/>
+          <with-param pos="6"/>
+        </call-macro>
+      </action>
+    </rule>
+    <rule comment="Reflexive adubir-se a + infinitive:conseguir;retain non-reflexive objects">
+      <pattern>
+        <pattern-item n="prnproref"/>
+        <pattern-item n="haber"/>
+        <pattern-item n="adubir_pp_ctx"/>
+        <pattern-item n="a"/>
+        <pattern-item n="inf"/>
+      </pattern>
+      <action>
+        <choose>
+          <when>
+            <test>
+              <and>
+                <equal>
+                  <clip pos="1" side="sl" part="persona"/>
+                  <clip pos="2" side="sl" part="persona"/>
+                </equal>
+                <or>
+                  <equal>
+                    <clip pos="1" side="sl" part="nbr"/>
+                    <clip pos="2" side="sl" part="nbr"/>
+                  </equal>
+                  <equal>
+                    <clip pos="1" side="sl" part="nbr"/>
+                    <lit-tag v="sp"/>
+                  </equal>
+                </or>
+              </and>
+            </test>
+            <let>
+              <clip pos="3" side="tl" part="gen"/>
+              <lit-tag v="m"/>
+            </let>
+            <let>
+              <clip pos="3" side="tl" part="nbr"/>
+              <lit-tag v="sg"/>
+            </let>
+            <out>
+              <lu>
+                <get-case-from pos="1">
+                  <clip pos="2" side="tl" part="lemh"/>
+                </get-case-from>
+                <clip pos="2" side="tl" part="a_verb"/>
+                <clip pos="2" side="tl" part="temps"/>
+                <clip pos="2" side="tl" part="persona"/>
+                <clip pos="2" side="tl" part="gen"/>
+                <clip pos="2" side="tl" part="nbr"/>
+                <clip pos="2" side="tl" part="lemq"/>
+              </lu>
+              <b pos="2"/>
+              <lu>
+                <clip pos="3" side="tl" part="lemh"/>
+                <clip pos="3" side="tl" part="a_verb"/>
+                <clip pos="3" side="tl" part="temps"/>
+                <clip pos="3" side="tl" part="persona"/>
+                <clip pos="3" side="tl" part="gen"/>
+                <clip pos="3" side="tl" part="nbr"/>
+                <clip pos="3" side="tl" part="lemq"/>
+              </lu>
+              <b pos="3"/>
+              <lu>
+                <clip pos="5" side="tl" part="lemh"/>
+                <clip pos="5" side="tl" part="a_verb"/>
+                <clip pos="5" side="tl" part="temps"/>
+                <clip pos="5" side="tl" part="persona"/>
+                <clip pos="5" side="tl" part="gen"/>
+                <clip pos="5" side="tl" part="nbr"/>
+                <clip pos="5" side="tl" part="lemq"/>
+              </lu>
+            </out>
+          </when>
+          <otherwise>
+            <out>
+              <lu>
+                <clip pos="1" side="tl" part="whole"/>
+              </lu>
+              <b pos="1"/>
+            </out>
+            <let>
+              <clip pos="3" side="tl" part="gen"/>
+              <lit-tag v="m"/>
+            </let>
+            <let>
+              <clip pos="3" side="tl" part="nbr"/>
+              <lit-tag v="sg"/>
+            </let>
+            <out>
+              <lu>
+                <clip pos="2" side="tl" part="lemh"/>
+                <clip pos="2" side="tl" part="a_verb"/>
+                <clip pos="2" side="tl" part="temps"/>
+                <clip pos="2" side="tl" part="persona"/>
+                <clip pos="2" side="tl" part="gen"/>
+                <clip pos="2" side="tl" part="nbr"/>
+                <clip pos="2" side="tl" part="lemq"/>
+              </lu>
+              <b pos="2"/>
+              <lu>
+                <clip pos="3" side="tl" part="lemh"/>
+                <clip pos="3" side="tl" part="a_verb"/>
+                <clip pos="3" side="tl" part="temps"/>
+                <clip pos="3" side="tl" part="persona"/>
+                <clip pos="3" side="tl" part="gen"/>
+                <clip pos="3" side="tl" part="nbr"/>
+                <clip pos="3" side="tl" part="lemq"/>
+              </lu>
+              <b pos="3"/>
+              <lu>
+                <clip pos="5" side="tl" part="lemh"/>
+                <clip pos="5" side="tl" part="a_verb"/>
+                <clip pos="5" side="tl" part="temps"/>
+                <clip pos="5" side="tl" part="persona"/>
+                <clip pos="5" side="tl" part="gen"/>
+                <clip pos="5" side="tl" part="nbr"/>
+                <clip pos="5" side="tl" part="lemq"/>
+              </lu>
+            </out>
+          </otherwise>
+        </choose>
+      </action>
+    </rule>
+    <rule comment="Reflexive adubir-se a + infinitive:conseguir;retain non-reflexive objects">
+      <pattern>
+        <pattern-item n="prnproref"/>
+        <pattern-item n="haber"/>
+        <pattern-item n="adubir_pp_ctx"/>
+        <pattern-item n="a"/>
+        <pattern-item n="inf"/>
+        <pattern-item n="prnenc"/>
+      </pattern>
+      <action>
+        <choose>
+          <when>
+            <test>
+              <and>
+                <equal>
+                  <clip pos="1" side="sl" part="persona"/>
+                  <clip pos="2" side="sl" part="persona"/>
+                </equal>
+                <or>
+                  <equal>
+                    <clip pos="1" side="sl" part="nbr"/>
+                    <clip pos="2" side="sl" part="nbr"/>
+                  </equal>
+                  <equal>
+                    <clip pos="1" side="sl" part="nbr"/>
+                    <lit-tag v="sp"/>
+                  </equal>
+                </or>
+              </and>
+            </test>
+            <let>
+              <clip pos="3" side="tl" part="gen"/>
+              <lit-tag v="m"/>
+            </let>
+            <let>
+              <clip pos="3" side="tl" part="nbr"/>
+              <lit-tag v="sg"/>
+            </let>
+            <out>
+              <lu>
+                <get-case-from pos="1">
+                  <clip pos="2" side="tl" part="lemh"/>
+                </get-case-from>
+                <clip pos="2" side="tl" part="a_verb"/>
+                <clip pos="2" side="tl" part="temps"/>
+                <clip pos="2" side="tl" part="persona"/>
+                <clip pos="2" side="tl" part="gen"/>
+                <clip pos="2" side="tl" part="nbr"/>
+                <clip pos="2" side="tl" part="lemq"/>
+              </lu>
+              <b pos="2"/>
+              <lu>
+                <clip pos="3" side="tl" part="lemh"/>
+                <clip pos="3" side="tl" part="a_verb"/>
+                <clip pos="3" side="tl" part="temps"/>
+                <clip pos="3" side="tl" part="persona"/>
+                <clip pos="3" side="tl" part="gen"/>
+                <clip pos="3" side="tl" part="nbr"/>
+                <clip pos="3" side="tl" part="lemq"/>
+              </lu>
+              <b pos="3"/>
+            </out>
+            <call-macro n="f_outverb2">
+              <with-param pos="5"/>
+              <with-param pos="6"/>
+            </call-macro>
+          </when>
+          <otherwise>
+            <out>
+              <lu>
+                <clip pos="1" side="tl" part="whole"/>
+              </lu>
+              <b pos="1"/>
+            </out>
+            <let>
+              <clip pos="3" side="tl" part="gen"/>
+              <lit-tag v="m"/>
+            </let>
+            <let>
+              <clip pos="3" side="tl" part="nbr"/>
+              <lit-tag v="sg"/>
+            </let>
+            <out>
+              <lu>
+                <clip pos="2" side="tl" part="lemh"/>
+                <clip pos="2" side="tl" part="a_verb"/>
+                <clip pos="2" side="tl" part="temps"/>
+                <clip pos="2" side="tl" part="persona"/>
+                <clip pos="2" side="tl" part="gen"/>
+                <clip pos="2" side="tl" part="nbr"/>
+                <clip pos="2" side="tl" part="lemq"/>
+              </lu>
+              <b pos="2"/>
+              <lu>
+                <clip pos="3" side="tl" part="lemh"/>
+                <clip pos="3" side="tl" part="a_verb"/>
+                <clip pos="3" side="tl" part="temps"/>
+                <clip pos="3" side="tl" part="persona"/>
+                <clip pos="3" side="tl" part="gen"/>
+                <clip pos="3" side="tl" part="nbr"/>
+                <clip pos="3" side="tl" part="lemq"/>
+              </lu>
+              <b pos="3"/>
+            </out>
+            <call-macro n="f_outverb2">
+              <with-param pos="5"/>
+              <with-param pos="6"/>
+            </call-macro>
+          </otherwise>
+        </choose>
+      </action>
+    </rule>
+    <rule comment="Reflexive adubir-se a + infinitive:conseguir;retain non-reflexive objects">
+      <pattern>
+        <pattern-item n="prnproref"/>
+        <pattern-item n="haber"/>
+        <pattern-item n="adubir_pp_ctx"/>
+        <pattern-item n="a"/>
+        <pattern-item n="inf"/>
+        <pattern-item n="prnenc"/>
+        <pattern-item n="prnenc"/>
+      </pattern>
+      <action>
+        <choose>
+          <when>
+            <test>
+              <and>
+                <equal>
+                  <clip pos="1" side="sl" part="persona"/>
+                  <clip pos="2" side="sl" part="persona"/>
+                </equal>
+                <or>
+                  <equal>
+                    <clip pos="1" side="sl" part="nbr"/>
+                    <clip pos="2" side="sl" part="nbr"/>
+                  </equal>
+                  <equal>
+                    <clip pos="1" side="sl" part="nbr"/>
+                    <lit-tag v="sp"/>
+                  </equal>
+                </or>
+              </and>
+            </test>
+            <let>
+              <clip pos="3" side="tl" part="gen"/>
+              <lit-tag v="m"/>
+            </let>
+            <let>
+              <clip pos="3" side="tl" part="nbr"/>
+              <lit-tag v="sg"/>
+            </let>
+            <out>
+              <lu>
+                <get-case-from pos="1">
+                  <clip pos="2" side="tl" part="lemh"/>
+                </get-case-from>
+                <clip pos="2" side="tl" part="a_verb"/>
+                <clip pos="2" side="tl" part="temps"/>
+                <clip pos="2" side="tl" part="persona"/>
+                <clip pos="2" side="tl" part="gen"/>
+                <clip pos="2" side="tl" part="nbr"/>
+                <clip pos="2" side="tl" part="lemq"/>
+              </lu>
+              <b pos="2"/>
+              <lu>
+                <clip pos="3" side="tl" part="lemh"/>
+                <clip pos="3" side="tl" part="a_verb"/>
+                <clip pos="3" side="tl" part="temps"/>
+                <clip pos="3" side="tl" part="persona"/>
+                <clip pos="3" side="tl" part="gen"/>
+                <clip pos="3" side="tl" part="nbr"/>
+                <clip pos="3" side="tl" part="lemq"/>
+              </lu>
+              <b pos="3"/>
+            </out>
+            <call-macro n="f_outverb3">
+              <with-param pos="5"/>
+              <with-param pos="6"/>
+              <with-param pos="7"/>
+            </call-macro>
+          </when>
+          <otherwise>
+            <out>
+              <lu>
+                <clip pos="1" side="tl" part="whole"/>
+              </lu>
+              <b pos="1"/>
+            </out>
+            <let>
+              <clip pos="3" side="tl" part="gen"/>
+              <lit-tag v="m"/>
+            </let>
+            <let>
+              <clip pos="3" side="tl" part="nbr"/>
+              <lit-tag v="sg"/>
+            </let>
+            <out>
+              <lu>
+                <clip pos="2" side="tl" part="lemh"/>
+                <clip pos="2" side="tl" part="a_verb"/>
+                <clip pos="2" side="tl" part="temps"/>
+                <clip pos="2" side="tl" part="persona"/>
+                <clip pos="2" side="tl" part="gen"/>
+                <clip pos="2" side="tl" part="nbr"/>
+                <clip pos="2" side="tl" part="lemq"/>
+              </lu>
+              <b pos="2"/>
+              <lu>
+                <clip pos="3" side="tl" part="lemh"/>
+                <clip pos="3" side="tl" part="a_verb"/>
+                <clip pos="3" side="tl" part="temps"/>
+                <clip pos="3" side="tl" part="persona"/>
+                <clip pos="3" side="tl" part="gen"/>
+                <clip pos="3" side="tl" part="nbr"/>
+                <clip pos="3" side="tl" part="lemq"/>
+              </lu>
+              <b pos="3"/>
+            </out>
+            <call-macro n="f_outverb3">
+              <with-param pos="5"/>
+              <with-param pos="6"/>
+              <with-param pos="7"/>
+            </call-macro>
+          </otherwise>
+        </choose>
+      </action>
+    </rule>
+    <rule comment="Reflexive adubir-se a + infinitive:conseguir;retain non-reflexive objects">
+      <pattern>
+        <pattern-item n="prnproref"/>
+        <pattern-item n="ir"/>
+        <pattern-item n="adubir_inf_ctx"/>
+        <pattern-item n="a"/>
+        <pattern-item n="inf"/>
+      </pattern>
+      <action>
+        <choose>
+          <when>
+            <test>
+              <and>
+                <equal>
+                  <clip pos="1" side="sl" part="persona"/>
+                  <clip pos="2" side="sl" part="persona"/>
+                </equal>
+                <or>
+                  <equal>
+                    <clip pos="1" side="sl" part="nbr"/>
+                    <clip pos="2" side="sl" part="nbr"/>
+                  </equal>
+                  <equal>
+                    <clip pos="1" side="sl" part="nbr"/>
+                    <lit-tag v="sp"/>
+                  </equal>
+                </or>
+              </and>
+            </test>
+            <out>
+              <lu>
+                <get-case-from pos="1">
+                  <clip pos="3" side="tl" part="lemh"/>
+                </get-case-from>
+                <clip pos="3" side="tl" part="a_verb"/>
+                <lit-tag v="ifi"/>
+                <clip pos="2" side="tl" part="persona"/>
+                <clip pos="3" side="tl" part="gen"/>
+                <clip pos="2" side="tl" part="nbr"/>
+                <clip pos="3" side="tl" part="lemq"/>
+              </lu>
+              <b pos="3"/>
+              <lu>
+                <clip pos="5" side="tl" part="lemh"/>
+                <clip pos="5" side="tl" part="a_verb"/>
+                <clip pos="5" side="tl" part="temps"/>
+                <clip pos="5" side="tl" part="persona"/>
+                <clip pos="5" side="tl" part="gen"/>
+                <clip pos="5" side="tl" part="nbr"/>
+                <clip pos="5" side="tl" part="lemq"/>
+              </lu>
+            </out>
+          </when>
+          <otherwise>
+            <out>
+              <lu>
+                <clip pos="1" side="tl" part="whole"/>
+              </lu>
+              <b pos="1"/>
+            </out>
+            <out>
+              <lu>
+                <get-case-from pos="2">
+                  <clip pos="3" side="tl" part="lemh"/>
+                </get-case-from>
+                <clip pos="3" side="tl" part="a_verb"/>
+                <lit-tag v="ifi"/>
+                <clip pos="2" side="tl" part="persona"/>
+                <clip pos="3" side="tl" part="gen"/>
+                <clip pos="2" side="tl" part="nbr"/>
+                <clip pos="3" side="tl" part="lemq"/>
+              </lu>
+              <b pos="3"/>
+              <lu>
+                <clip pos="5" side="tl" part="lemh"/>
+                <clip pos="5" side="tl" part="a_verb"/>
+                <clip pos="5" side="tl" part="temps"/>
+                <clip pos="5" side="tl" part="persona"/>
+                <clip pos="5" side="tl" part="gen"/>
+                <clip pos="5" side="tl" part="nbr"/>
+                <clip pos="5" side="tl" part="lemq"/>
+              </lu>
+            </out>
+          </otherwise>
+        </choose>
+      </action>
+    </rule>
+    <rule comment="Infinitival adubir-se a:conseguir without reflexive enclitic">
+      <pattern>
+        <pattern-item n="ir"/>
+        <pattern-item n="adubir_inf_ctx"/>
+        <pattern-item n="adubir_refenc_ctx"/>
+        <pattern-item n="a"/>
+        <pattern-item n="inf"/>
+      </pattern>
+      <action>
+        <out>
+          <lu>
+            <get-case-from pos="1">
+              <clip pos="2" side="tl" part="lemh"/>
+            </get-case-from>
+            <clip pos="2" side="tl" part="a_verb"/>
+            <lit-tag v="ifi"/>
+            <clip pos="1" side="tl" part="persona"/>
+            <clip pos="2" side="tl" part="gen"/>
+            <clip pos="1" side="tl" part="nbr"/>
+            <clip pos="2" side="tl" part="lemq"/>
+          </lu>
+          <b pos="3"/>
+          <lu>
+            <clip pos="5" side="tl" part="lemh"/>
+            <clip pos="5" side="tl" part="a_verb"/>
+            <clip pos="5" side="tl" part="temps"/>
+            <clip pos="5" side="tl" part="persona"/>
+            <clip pos="5" side="tl" part="gen"/>
+            <clip pos="5" side="tl" part="nbr"/>
+            <clip pos="5" side="tl" part="lemq"/>
+          </lu>
+        </out>
+      </action>
+    </rule>
+    <rule comment="Reflexive adubir-se a + infinitive:conseguir;retain non-reflexive objects">
+      <pattern>
+        <pattern-item n="prnproref"/>
+        <pattern-item n="ir"/>
+        <pattern-item n="adubir_inf_ctx"/>
+        <pattern-item n="a"/>
+        <pattern-item n="inf"/>
+        <pattern-item n="prnenc"/>
+      </pattern>
+      <action>
+        <choose>
+          <when>
+            <test>
+              <and>
+                <equal>
+                  <clip pos="1" side="sl" part="persona"/>
+                  <clip pos="2" side="sl" part="persona"/>
+                </equal>
+                <or>
+                  <equal>
+                    <clip pos="1" side="sl" part="nbr"/>
+                    <clip pos="2" side="sl" part="nbr"/>
+                  </equal>
+                  <equal>
+                    <clip pos="1" side="sl" part="nbr"/>
+                    <lit-tag v="sp"/>
+                  </equal>
+                </or>
+              </and>
+            </test>
+            <out>
+              <lu>
+                <get-case-from pos="1">
+                  <clip pos="3" side="tl" part="lemh"/>
+                </get-case-from>
+                <clip pos="3" side="tl" part="a_verb"/>
+                <lit-tag v="ifi"/>
+                <clip pos="2" side="tl" part="persona"/>
+                <clip pos="3" side="tl" part="gen"/>
+                <clip pos="2" side="tl" part="nbr"/>
+                <clip pos="3" side="tl" part="lemq"/>
+              </lu>
+              <b pos="3"/>
+            </out>
+            <call-macro n="f_outverb2">
+              <with-param pos="5"/>
+              <with-param pos="6"/>
+            </call-macro>
+          </when>
+          <otherwise>
+            <out>
+              <lu>
+                <clip pos="1" side="tl" part="whole"/>
+              </lu>
+              <b pos="1"/>
+            </out>
+            <out>
+              <lu>
+                <get-case-from pos="2">
+                  <clip pos="3" side="tl" part="lemh"/>
+                </get-case-from>
+                <clip pos="3" side="tl" part="a_verb"/>
+                <lit-tag v="ifi"/>
+                <clip pos="2" side="tl" part="persona"/>
+                <clip pos="3" side="tl" part="gen"/>
+                <clip pos="2" side="tl" part="nbr"/>
+                <clip pos="3" side="tl" part="lemq"/>
+              </lu>
+              <b pos="3"/>
+            </out>
+            <call-macro n="f_outverb2">
+              <with-param pos="5"/>
+              <with-param pos="6"/>
+            </call-macro>
+          </otherwise>
+        </choose>
+      </action>
+    </rule>
+    <rule comment="Infinitival adubir-se a:conseguir without reflexive enclitic">
+      <pattern>
+        <pattern-item n="ir"/>
+        <pattern-item n="adubir_inf_ctx"/>
+        <pattern-item n="adubir_refenc_ctx"/>
+        <pattern-item n="a"/>
+        <pattern-item n="inf"/>
+        <pattern-item n="prnenc"/>
+      </pattern>
+      <action>
+        <out>
+          <lu>
+            <get-case-from pos="1">
+              <clip pos="2" side="tl" part="lemh"/>
+            </get-case-from>
+            <clip pos="2" side="tl" part="a_verb"/>
+            <lit-tag v="ifi"/>
+            <clip pos="1" side="tl" part="persona"/>
+            <clip pos="2" side="tl" part="gen"/>
+            <clip pos="1" side="tl" part="nbr"/>
+            <clip pos="2" side="tl" part="lemq"/>
+          </lu>
+          <b pos="3"/>
+        </out>
+        <call-macro n="f_outverb2">
+          <with-param pos="5"/>
+          <with-param pos="6"/>
+        </call-macro>
+      </action>
+    </rule>
+    <rule comment="Reflexive adubir-se a + infinitive:conseguir;retain non-reflexive objects">
+      <pattern>
+        <pattern-item n="prnproref"/>
+        <pattern-item n="ir"/>
+        <pattern-item n="adubir_inf_ctx"/>
+        <pattern-item n="a"/>
+        <pattern-item n="inf"/>
+        <pattern-item n="prnenc"/>
+        <pattern-item n="prnenc"/>
+      </pattern>
+      <action>
+        <choose>
+          <when>
+            <test>
+              <and>
+                <equal>
+                  <clip pos="1" side="sl" part="persona"/>
+                  <clip pos="2" side="sl" part="persona"/>
+                </equal>
+                <or>
+                  <equal>
+                    <clip pos="1" side="sl" part="nbr"/>
+                    <clip pos="2" side="sl" part="nbr"/>
+                  </equal>
+                  <equal>
+                    <clip pos="1" side="sl" part="nbr"/>
+                    <lit-tag v="sp"/>
+                  </equal>
+                </or>
+              </and>
+            </test>
+            <out>
+              <lu>
+                <get-case-from pos="1">
+                  <clip pos="3" side="tl" part="lemh"/>
+                </get-case-from>
+                <clip pos="3" side="tl" part="a_verb"/>
+                <lit-tag v="ifi"/>
+                <clip pos="2" side="tl" part="persona"/>
+                <clip pos="3" side="tl" part="gen"/>
+                <clip pos="2" side="tl" part="nbr"/>
+                <clip pos="3" side="tl" part="lemq"/>
+              </lu>
+              <b pos="3"/>
+            </out>
+            <call-macro n="f_outverb3">
+              <with-param pos="5"/>
+              <with-param pos="6"/>
+              <with-param pos="7"/>
+            </call-macro>
+          </when>
+          <otherwise>
+            <out>
+              <lu>
+                <clip pos="1" side="tl" part="whole"/>
+              </lu>
+              <b pos="1"/>
+            </out>
+            <out>
+              <lu>
+                <get-case-from pos="2">
+                  <clip pos="3" side="tl" part="lemh"/>
+                </get-case-from>
+                <clip pos="3" side="tl" part="a_verb"/>
+                <lit-tag v="ifi"/>
+                <clip pos="2" side="tl" part="persona"/>
+                <clip pos="3" side="tl" part="gen"/>
+                <clip pos="2" side="tl" part="nbr"/>
+                <clip pos="3" side="tl" part="lemq"/>
+              </lu>
+              <b pos="3"/>
+            </out>
+            <call-macro n="f_outverb3">
+              <with-param pos="5"/>
+              <with-param pos="6"/>
+              <with-param pos="7"/>
+            </call-macro>
+          </otherwise>
+        </choose>
+      </action>
+    </rule>
+    <rule comment="Infinitival adubir-se a:conseguir without reflexive enclitic">
+      <pattern>
+        <pattern-item n="ir"/>
+        <pattern-item n="adubir_inf_ctx"/>
+        <pattern-item n="adubir_refenc_ctx"/>
+        <pattern-item n="a"/>
+        <pattern-item n="inf"/>
+        <pattern-item n="prnenc"/>
+        <pattern-item n="prnenc"/>
+      </pattern>
+      <action>
+        <out>
+          <lu>
+            <get-case-from pos="1">
+              <clip pos="2" side="tl" part="lemh"/>
+            </get-case-from>
+            <clip pos="2" side="tl" part="a_verb"/>
+            <lit-tag v="ifi"/>
+            <clip pos="1" side="tl" part="persona"/>
+            <clip pos="2" side="tl" part="gen"/>
+            <clip pos="1" side="tl" part="nbr"/>
+            <clip pos="2" side="tl" part="lemq"/>
+          </lu>
+          <b pos="3"/>
+        </out>
+        <call-macro n="f_outverb3">
+          <with-param pos="5"/>
+          <with-param pos="6"/>
+          <with-param pos="7"/>
+        </call-macro>
+      </action>
+    </rule>
+
+    <rule comment="adubir a + infinitive:conseguir + infinitive">
+      <pattern>
+        <pattern-item n="adubir_ctx"/>
+        <pattern-item n="a"/>
+        <pattern-item n="inf"/>
+      </pattern>
+      <action>
+        <out>
+          <lu>
+            <clip pos="1" side="tl" part="lemh"/>
+            <clip pos="1" side="tl" part="a_verb"/>
+            <clip pos="1" side="tl" part="temps"/>
+            <clip pos="1" side="tl" part="persona"/>
+            <clip pos="1" side="tl" part="gen"/>
+            <clip pos="1" side="tl" part="nbr"/>
+            <clip pos="1" side="tl" part="lemq"/>
+          </lu>
+          <b pos="1"/>
+          <lu>
+            <clip pos="3" side="tl" part="lemh"/>
+            <clip pos="3" side="tl" part="a_verb"/>
+            <clip pos="3" side="tl" part="temps"/>
+            <clip pos="3" side="tl" part="persona"/>
+            <clip pos="3" side="tl" part="gen"/>
+            <clip pos="3" side="tl" part="nbr"/>
+            <clip pos="3" side="tl" part="lemq"/>
+          </lu>
+        </out>
+      </action>
+    </rule>
+    <rule comment="adubir a + infinitive:conseguir + infinitive">
+      <pattern>
+        <pattern-item n="adubir_ctx"/>
+        <pattern-item n="a"/>
+        <pattern-item n="inf"/>
+        <pattern-item n="prnenc"/>
+      </pattern>
+      <action>
+        <out>
+          <lu>
+            <clip pos="1" side="tl" part="lemh"/>
+            <clip pos="1" side="tl" part="a_verb"/>
+            <clip pos="1" side="tl" part="temps"/>
+            <clip pos="1" side="tl" part="persona"/>
+            <clip pos="1" side="tl" part="gen"/>
+            <clip pos="1" side="tl" part="nbr"/>
+            <clip pos="1" side="tl" part="lemq"/>
+          </lu>
+          <b pos="1"/>
+        </out>
+        <call-macro n="f_outverb2">
+          <with-param pos="3"/>
+          <with-param pos="4"/>
+        </call-macro>
+      </action>
+    </rule>
+    <rule comment="adubir a + infinitive:conseguir + infinitive">
+      <pattern>
+        <pattern-item n="adubir_ctx"/>
+        <pattern-item n="a"/>
+        <pattern-item n="inf"/>
+        <pattern-item n="prnenc"/>
+        <pattern-item n="prnenc"/>
+      </pattern>
+      <action>
+        <out>
+          <lu>
+            <clip pos="1" side="tl" part="lemh"/>
+            <clip pos="1" side="tl" part="a_verb"/>
+            <clip pos="1" side="tl" part="temps"/>
+            <clip pos="1" side="tl" part="persona"/>
+            <clip pos="1" side="tl" part="gen"/>
+            <clip pos="1" side="tl" part="nbr"/>
+            <clip pos="1" side="tl" part="lemq"/>
+          </lu>
+          <b pos="1"/>
+        </out>
+        <call-macro n="f_outverb3">
+          <with-param pos="3"/>
+          <with-param pos="4"/>
+          <with-param pos="5"/>
+        </call-macro>
+      </action>
+    </rule>
+    <rule comment="adubir a + infinitive:conseguir + infinitive">
+      <pattern>
+        <pattern-item n="haber"/>
+        <pattern-item n="adubir_pp_ctx"/>
+        <pattern-item n="a"/>
+        <pattern-item n="inf"/>
+      </pattern>
+      <action>
+        <let>
+          <clip pos="2" side="tl" part="gen"/>
+          <lit-tag v="m"/>
+        </let>
+        <let>
+          <clip pos="2" side="tl" part="nbr"/>
+          <lit-tag v="sg"/>
+        </let>
+        <out>
+          <lu>
+            <clip pos="1" side="tl" part="lemh"/>
+            <clip pos="1" side="tl" part="a_verb"/>
+            <clip pos="1" side="tl" part="temps"/>
+            <clip pos="1" side="tl" part="persona"/>
+            <clip pos="1" side="tl" part="gen"/>
+            <clip pos="1" side="tl" part="nbr"/>
+            <clip pos="1" side="tl" part="lemq"/>
+          </lu>
+          <b pos="1"/>
+          <lu>
+            <clip pos="2" side="tl" part="lemh"/>
+            <clip pos="2" side="tl" part="a_verb"/>
+            <clip pos="2" side="tl" part="temps"/>
+            <clip pos="2" side="tl" part="persona"/>
+            <clip pos="2" side="tl" part="gen"/>
+            <clip pos="2" side="tl" part="nbr"/>
+            <clip pos="2" side="tl" part="lemq"/>
+          </lu>
+          <b pos="2"/>
+          <lu>
+            <clip pos="4" side="tl" part="lemh"/>
+            <clip pos="4" side="tl" part="a_verb"/>
+            <clip pos="4" side="tl" part="temps"/>
+            <clip pos="4" side="tl" part="persona"/>
+            <clip pos="4" side="tl" part="gen"/>
+            <clip pos="4" side="tl" part="nbr"/>
+            <clip pos="4" side="tl" part="lemq"/>
+          </lu>
+        </out>
+      </action>
+    </rule>
+    <rule comment="adubir a + infinitive:conseguir + infinitive">
+      <pattern>
+        <pattern-item n="haber"/>
+        <pattern-item n="adubir_pp_ctx"/>
+        <pattern-item n="a"/>
+        <pattern-item n="inf"/>
+        <pattern-item n="prnenc"/>
+      </pattern>
+      <action>
+        <let>
+          <clip pos="2" side="tl" part="gen"/>
+          <lit-tag v="m"/>
+        </let>
+        <let>
+          <clip pos="2" side="tl" part="nbr"/>
+          <lit-tag v="sg"/>
+        </let>
+        <out>
+          <lu>
+            <clip pos="1" side="tl" part="lemh"/>
+            <clip pos="1" side="tl" part="a_verb"/>
+            <clip pos="1" side="tl" part="temps"/>
+            <clip pos="1" side="tl" part="persona"/>
+            <clip pos="1" side="tl" part="gen"/>
+            <clip pos="1" side="tl" part="nbr"/>
+            <clip pos="1" side="tl" part="lemq"/>
+          </lu>
+          <b pos="1"/>
+          <lu>
+            <clip pos="2" side="tl" part="lemh"/>
+            <clip pos="2" side="tl" part="a_verb"/>
+            <clip pos="2" side="tl" part="temps"/>
+            <clip pos="2" side="tl" part="persona"/>
+            <clip pos="2" side="tl" part="gen"/>
+            <clip pos="2" side="tl" part="nbr"/>
+            <clip pos="2" side="tl" part="lemq"/>
+          </lu>
+          <b pos="2"/>
+        </out>
+        <call-macro n="f_outverb2">
+          <with-param pos="4"/>
+          <with-param pos="5"/>
+        </call-macro>
+      </action>
+    </rule>
+    <rule comment="adubir a + infinitive:conseguir + infinitive">
+      <pattern>
+        <pattern-item n="haber"/>
+        <pattern-item n="adubir_pp_ctx"/>
+        <pattern-item n="a"/>
+        <pattern-item n="inf"/>
+        <pattern-item n="prnenc"/>
+        <pattern-item n="prnenc"/>
+      </pattern>
+      <action>
+        <let>
+          <clip pos="2" side="tl" part="gen"/>
+          <lit-tag v="m"/>
+        </let>
+        <let>
+          <clip pos="2" side="tl" part="nbr"/>
+          <lit-tag v="sg"/>
+        </let>
+        <out>
+          <lu>
+            <clip pos="1" side="tl" part="lemh"/>
+            <clip pos="1" side="tl" part="a_verb"/>
+            <clip pos="1" side="tl" part="temps"/>
+            <clip pos="1" side="tl" part="persona"/>
+            <clip pos="1" side="tl" part="gen"/>
+            <clip pos="1" side="tl" part="nbr"/>
+            <clip pos="1" side="tl" part="lemq"/>
+          </lu>
+          <b pos="1"/>
+          <lu>
+            <clip pos="2" side="tl" part="lemh"/>
+            <clip pos="2" side="tl" part="a_verb"/>
+            <clip pos="2" side="tl" part="temps"/>
+            <clip pos="2" side="tl" part="persona"/>
+            <clip pos="2" side="tl" part="gen"/>
+            <clip pos="2" side="tl" part="nbr"/>
+            <clip pos="2" side="tl" part="lemq"/>
+          </lu>
+          <b pos="2"/>
+        </out>
+        <call-macro n="f_outverb3">
+          <with-param pos="4"/>
+          <with-param pos="5"/>
+          <with-param pos="6"/>
+        </call-macro>
+      </action>
+    </rule>
+    <rule comment="adubir a + infinitive:conseguir + infinitive">
+      <pattern>
+        <pattern-item n="ir"/>
+        <pattern-item n="adubir_inf_ctx"/>
+        <pattern-item n="a"/>
+        <pattern-item n="inf"/>
+      </pattern>
+      <action>
+        <out>
+          <lu>
+            <get-case-from pos="1">
+              <clip pos="2" side="tl" part="lemh"/>
+            </get-case-from>
+            <clip pos="2" side="tl" part="a_verb"/>
+            <lit-tag v="ifi"/>
+            <clip pos="1" side="tl" part="persona"/>
+            <clip pos="2" side="tl" part="gen"/>
+            <clip pos="1" side="tl" part="nbr"/>
+            <clip pos="2" side="tl" part="lemq"/>
+          </lu>
+          <b pos="2"/>
+          <lu>
+            <clip pos="4" side="tl" part="lemh"/>
+            <clip pos="4" side="tl" part="a_verb"/>
+            <clip pos="4" side="tl" part="temps"/>
+            <clip pos="4" side="tl" part="persona"/>
+            <clip pos="4" side="tl" part="gen"/>
+            <clip pos="4" side="tl" part="nbr"/>
+            <clip pos="4" side="tl" part="lemq"/>
+          </lu>
+        </out>
+      </action>
+    </rule>
+    <rule comment="adubir a + infinitive:conseguir + infinitive">
+      <pattern>
+        <pattern-item n="ir"/>
+        <pattern-item n="adubir_inf_ctx"/>
+        <pattern-item n="a"/>
+        <pattern-item n="inf"/>
+        <pattern-item n="prnenc"/>
+      </pattern>
+      <action>
+        <out>
+          <lu>
+            <get-case-from pos="1">
+              <clip pos="2" side="tl" part="lemh"/>
+            </get-case-from>
+            <clip pos="2" side="tl" part="a_verb"/>
+            <lit-tag v="ifi"/>
+            <clip pos="1" side="tl" part="persona"/>
+            <clip pos="2" side="tl" part="gen"/>
+            <clip pos="1" side="tl" part="nbr"/>
+            <clip pos="2" side="tl" part="lemq"/>
+          </lu>
+          <b pos="2"/>
+        </out>
+        <call-macro n="f_outverb2">
+          <with-param pos="4"/>
+          <with-param pos="5"/>
+        </call-macro>
+      </action>
+    </rule>
+    <rule comment="adubir a + infinitive:conseguir + infinitive">
+      <pattern>
+        <pattern-item n="ir"/>
+        <pattern-item n="adubir_inf_ctx"/>
+        <pattern-item n="a"/>
+        <pattern-item n="inf"/>
+        <pattern-item n="prnenc"/>
+        <pattern-item n="prnenc"/>
+      </pattern>
+      <action>
+        <out>
+          <lu>
+            <get-case-from pos="1">
+              <clip pos="2" side="tl" part="lemh"/>
+            </get-case-from>
+            <clip pos="2" side="tl" part="a_verb"/>
+            <lit-tag v="ifi"/>
+            <clip pos="1" side="tl" part="persona"/>
+            <clip pos="2" side="tl" part="gen"/>
+            <clip pos="1" side="tl" part="nbr"/>
+            <clip pos="2" side="tl" part="lemq"/>
+          </lu>
+          <b pos="2"/>
+        </out>
+        <call-macro n="f_outverb3">
+          <with-param pos="4"/>
+          <with-param pos="5"/>
+          <with-param pos="6"/>
+        </call-macro>
+      </action>
+    </rule>
+
 
     <rule> 
       <pattern>
