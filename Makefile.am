@@ -31,6 +31,7 @@ TARGETS_COMMON =		\
 	$(PREFIX1).rlx.bin	\
 	$(PREFIX2).rlx.bin	\
 	$(PREFIX1).prefs.rlx.bin	\
+	$(PREFIX1).pastprefs.rlx.bin	\
 	prefs/$(PREFIX1).xml
 
 # This include defines goals for install-modes, .deps/.d and .mode files:
@@ -75,6 +76,9 @@ $(PREFIX1).autogen.bin: $(AP_SRC2)/$(LANG2).autogen.bin
 ###############################################################################
 
 $(PREFIX1).prefs.rlx.bin: $(AP_SRC2)/$(LANG2).prefs.rlx.bin
+	cp $< $@
+
+$(PREFIX1).pastprefs.rlx.bin: $(AP_SRC2)/$(LANG2).pastprefs.rlx.bin
 	cp $< $@
 
 ###############################################################################
@@ -190,8 +194,7 @@ EXTRA_DIST=					\
 		$(BASENAME).$(PREFIX1).t2x	\
 		$(BASENAME).$(PREFIX2).t1x	\
 		$(BASENAME).$(PREFIX2).t2x	\
-		modes.xml			\
-		$(PREFIX1).preferences.xml
+		modes.xml
 
 #$(BASENAME).$(PREFIX1).t3x
 #$(BASENAME).$(PREFIX2).t3x

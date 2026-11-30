@@ -289,6 +289,7 @@
 
 <def-cat n="handaxe_defdet"><cat-item tags="det.def.*"/></def-cat>
 <def-cat n="handaxe_ctx"><cat-item lemma="hacha# de mano" tags="n.f.sg"/></def-cat>
+<def-cat n="past_fallback"><cat-item tags="vblex.ifi.*"/><cat-item tags="vbser.ifi.*"/><cat-item tags="vbmod.ifi.*"/><cat-item tags="vbhaver.ifi.*"/><cat-item tags="vaux.ifi.*"/></def-cat>
 </section-def-cats>
 
   <section-def-attrs>
@@ -466,6 +467,12 @@
     <!-- Used only by f_title_pos, never by rule matching. -->
     <def-attr n="a_title_pos"><attr-item tags="n"/></def-attr>
   <def-attr n="a_ar_sup"><attr-item tags="adj.sup"/></def-attr>
+
+    <!-- Internal generation preference; source tense remains unchanged. -->
+    <def-attr n="a_past_person"><attr-item tags="p1"/><attr-item tags="p2"/><attr-item tags="p3"/></def-attr>
+    <def-attr n="a_past_number"><attr-item tags="sg"/><attr-item tags="pl"/></def-attr>
+    <def-attr n="a_past_time"><attr-item tags="ifi_periphrastic"/></def-attr>
+    <def-attr n="a_past_verb"><attr-item tags="vblex"/><attr-item tags="vbser"/><attr-item tags="vbmod"/><attr-item tags="vbhaver"/><attr-item tags="vaux"/></def-attr>
 </section-def-attrs>
 
   <section-def-vars>
@@ -1071,8 +1078,7 @@
 	       </out>
 	      </when>
 	      <otherwise>  -->
-	        <out>
-	          <lu>
+	        <choose><when><test><equal><clip pos="1" side="tl" part="a_past_time"/><lit-tag v="ifi_periphrastic"/></equal></test><out><lu><get-case-from pos="1"><lit v="ir"/></get-case-from><lit-tag v="vaux"/><clip pos="1" side="tl" part="a_past_person"/><clip pos="1" side="tl" part="a_past_number"/></lu><b/></out><choose><when><test><equal><case-of pos="1" side="tl" part="lemh"/><lit v="Aa"/></equal></test><modify-case><clip pos="1" side="tl" part="lemh"/><lit v="aa"/></modify-case></when></choose><out><lu><clip pos="1" side="tl" part="lemh"/><clip pos="1" side="tl" part="a_past_verb"/><lit-tag v="inf"/><clip pos="1" side="tl" part="lemq"/></lu></out></when><otherwise><out><lu>
 	            <clip pos="1" side="tl" part="lemh"/>
 	            <clip pos="1" side="tl" part="a_verb"/>
 	            <clip pos="1" side="tl" part="temps"/>
@@ -1080,8 +1086,7 @@
 	            <clip pos="1" side="tl" part="gen"/>
 	            <clip pos="1" side="tl" part="nbr"/>
 	            <clip pos="1" side="tl" part="lemq"/>
-	          </lu>
-	        </out>
+	          </lu></out></otherwise></choose>
 	        
 <!--	      </otherwise>
       </choose>  -->
@@ -5781,28 +5786,33 @@
         <clip pos="2" side="tl" part="a_encpro"/>
 	      <lit-tag v="pro"/>
 	    </let>
-	    <out>
-	        <lu>
+	    <out><lu>
       		<clip pos="2" side="tl" part="lem"/>
 		      <clip pos="2" side="tl" part="a_prnpro"/>
 		      <clip pos="2" side="tl" part="persona"/>
 		      <clip pos="2" side="tl" part="gen"/>
 		      <clip pos="2" side="tl" part="nbr"/>
-	        </lu>
-	        <b pos="1"/>
-	        <lu>
+	        </lu><b pos="1"/></out>
+<choose><when><test><equal><clip pos="1" side="tl" part="a_past_time"/><lit-tag v="ifi_periphrastic"/></equal></test><out><lu><get-case-from pos="1"><lit v="ir"/></get-case-from><lit-tag v="vaux"/><clip pos="1" side="tl" part="a_past_person"/><clip pos="1" side="tl" part="a_past_number"/></lu><b/></out><choose><when><test><equal><case-of pos="1" side="tl" part="lemh"/><lit v="Aa"/></equal></test><modify-case><clip pos="1" side="tl" part="lemh"/><lit v="aa"/></modify-case></when></choose><out><lu><clip pos="1" side="tl" part="lemh"/><clip pos="1" side="tl" part="a_past_verb"/><lit-tag v="inf"/><clip pos="1" side="tl" part="lemq"/></lu></out></when><otherwise><out><lu>
       		  <clip pos="1" side="tl" part="lemh"/>
       		  <clip pos="1" side="tl" part="a_verb"/>
       		  <clip pos="1" side="tl" part="temps"/>
       		  <clip pos="1" side="tl" part="persona"/>
       		  <clip pos="1" side="tl" part="nbr"/>
       		  <clip pos="1" side="tl" part="lemq"/>
-	        </lu>		
-	    </out>
+	        </lu></out></otherwise></choose>
 	  </when>
 	  <otherwise>
-	    <out>
-	      <mlu>
+	    <choose><when><test><equal><clip pos="1" side="tl" part="a_past_time"/><lit-tag v="ifi_periphrastic"/></equal></test><out><lu><get-case-from pos="1"><lit v="ir"/></get-case-from><lit-tag v="vaux"/><clip pos="1" side="tl" part="a_past_person"/><clip pos="1" side="tl" part="a_past_number"/></lu><b/></out><choose><when><test><equal><case-of pos="1" side="tl" part="lemh"/><lit v="Aa"/></equal></test><modify-case><clip pos="1" side="tl" part="lemh"/><lit v="aa"/></modify-case></when></choose><out><mlu>
+		<lu><clip pos="1" side="tl" part="lemh"/><clip pos="1" side="tl" part="a_past_verb"/><lit-tag v="inf"/></lu><lu>
+		  <clip pos="2" side="tl" part="lem"/>
+		  <clip pos="2" side="tl" part="a_prnenc"/>
+		  <clip pos="2" side="tl" part="persona"/>
+		  <clip pos="2" side="tl" part="gen"/>
+		  <clip pos="2" side="tl" part="nbr"/>
+		  <clip pos="1" side="tl" part="lemq"/>
+		</lu>
+	      </mlu></out></when><otherwise><out><mlu>
 		<lu>
 		  <clip pos="1" side="tl" part="lemh"/>
 		  <clip pos="1" side="tl" part="a_verb"/>
@@ -5818,8 +5828,7 @@
 		  <clip pos="2" side="tl" part="nbr"/>
 		  <clip pos="1" side="tl" part="lemq"/>
 		</lu>  
-	      </mlu>
-	    </out>
+	      </mlu></out></otherwise></choose>
 	  </otherwise>
 	</choose>
       </action>
@@ -5858,36 +5867,46 @@
         <clip pos="3" side="tl" part="a_encpro"/>
 	      <lit-tag v="pro"/>
 	    </let>
-	    <out>
-	        <lu>
+	    <out><lu>
       		<clip pos="2" side="tl" part="lem"/>
 		      <clip pos="2" side="tl" part="a_prnpro"/>
 		      <clip pos="2" side="tl" part="persona"/>
 		      <clip pos="2" side="tl" part="gen"/>
 		      <clip pos="2" side="tl" part="nbr"/>
-	        </lu>
-	        <b pos="1"/>
-	        <lu>
+	        </lu><b pos="1"/><lu>
       		<clip pos="3" side="tl" part="lem"/>
 		      <clip pos="3" side="tl" part="a_prnpro"/>
 		      <clip pos="3" side="tl" part="persona"/>
 		      <clip pos="3" side="tl" part="gen"/>
 		      <clip pos="3" side="tl" part="nbr"/>
-	        </lu>
-	        <b pos="2"/>
-	        <lu>
+	        </lu><b pos="2"/></out>
+<choose><when><test><equal><clip pos="1" side="tl" part="a_past_time"/><lit-tag v="ifi_periphrastic"/></equal></test><out><lu><get-case-from pos="1"><lit v="ir"/></get-case-from><lit-tag v="vaux"/><clip pos="1" side="tl" part="a_past_person"/><clip pos="1" side="tl" part="a_past_number"/></lu><b/></out><choose><when><test><equal><case-of pos="1" side="tl" part="lemh"/><lit v="Aa"/></equal></test><modify-case><clip pos="1" side="tl" part="lemh"/><lit v="aa"/></modify-case></when></choose><out><lu><clip pos="1" side="tl" part="lemh"/><clip pos="1" side="tl" part="a_past_verb"/><lit-tag v="inf"/><clip pos="1" side="tl" part="lemq"/></lu></out></when><otherwise><out><lu>
       		  <clip pos="1" side="tl" part="lemh"/>
       		  <clip pos="1" side="tl" part="a_verb"/>
       		  <clip pos="1" side="tl" part="temps"/>
       		  <clip pos="1" side="tl" part="persona"/>
       		  <clip pos="1" side="tl" part="nbr"/>
       		  <clip pos="1" side="tl" part="lemq"/>
-	        </lu>		
-	    </out>
+	        </lu></out></otherwise></choose>
 	  </when>
 	  <otherwise>
-	    <out>
-	      <mlu>
+	    <choose><when><test><equal><clip pos="1" side="tl" part="a_past_time"/><lit-tag v="ifi_periphrastic"/></equal></test><out><lu><get-case-from pos="1"><lit v="ir"/></get-case-from><lit-tag v="vaux"/><clip pos="1" side="tl" part="a_past_person"/><clip pos="1" side="tl" part="a_past_number"/></lu><b/></out><choose><when><test><equal><case-of pos="1" side="tl" part="lemh"/><lit v="Aa"/></equal></test><modify-case><clip pos="1" side="tl" part="lemh"/><lit v="aa"/></modify-case></when></choose><out><mlu>
+		<lu><clip pos="1" side="tl" part="lemh"/><clip pos="1" side="tl" part="a_past_verb"/><lit-tag v="inf"/></lu><lu>
+		  <clip pos="2" side="tl" part="lem"/>
+		  <clip pos="2" side="tl" part="a_prnenc"/>
+		  <clip pos="2" side="tl" part="persona"/>
+		  <clip pos="2" side="tl" part="gen"/>
+		  <clip pos="2" side="tl" part="nbr"/>
+		</lu>
+		<lu>
+		  <clip pos="3" side="tl" part="lem"/>
+		  <clip pos="3" side="tl" part="a_prnenc"/>
+		  <clip pos="3" side="tl" part="persona"/>
+		  <clip pos="3" side="tl" part="gen"/>
+		  <clip pos="3" side="tl" part="nbr"/>
+		  <clip pos="1" side="tl" part="lemq"/>
+		</lu>
+	      </mlu></out></when><otherwise><out><mlu>
 		<lu>
 		  <clip pos="1" side="tl" part="lemh"/>
 		  <clip pos="1" side="tl" part="a_verb"/>
@@ -5910,8 +5929,7 @@
 		  <clip pos="3" side="tl" part="nbr"/>
 		  <clip pos="1" side="tl" part="lemq"/>
 		</lu>  
-	      </mlu>
-	    </out>
+	      </mlu></out></otherwise></choose>
 	  </otherwise>
 	</choose>
       </action>
@@ -5954,31 +5972,27 @@
 	<pattern-item n="pp_nohaber"/>
       </pattern>
       <action>
-	<out>
-	  <lu>
+	<out><lu>
 	    <get-case-from pos="1">
 	      <lit v="en"/>
 	    </get-case-from>
 	    <clip pos="1" side="tl" part="a_prep"/>
-	  </lu>
-	  <b pos="1"/>
-	  <lu>   
+	  </lu><b pos="1"/></out>
+<choose><when><test><equal><clip pos="3" side="tl" part="a_past_time"/><lit-tag v="ifi_periphrastic"/></equal></test><out><lu><get-case-from pos="3"><lit v="ir"/></get-case-from><lit-tag v="vaux"/><clip pos="3" side="tl" part="a_past_person"/><clip pos="3" side="tl" part="a_past_number"/></lu><b/></out><choose><when><test><equal><case-of pos="3" side="tl" part="lemh"/><lit v="Aa"/></equal></test><modify-case><clip pos="3" side="tl" part="lemh"/><lit v="aa"/></modify-case></when></choose><out><lu><clip pos="3" side="tl" part="lemh"/><clip pos="3" side="tl" part="a_past_verb"/><lit-tag v="inf"/><clip pos="3" side="tl" part="lemq"/></lu></out></when><otherwise><out><lu>
 	    <clip pos="3" side="tl" part="lem"/>
 	    <lit-tag v="vaux"/>
 	    <clip pos="3" side="tl" part="temps"/>
 	    <clip pos="3" side="tl" part="persona"/>
 	    <clip pos="3" side="tl" part="nbr"/>
-	  </lu>  
-	  <b pos="2"/>
-	  <lu>
+	  </lu></out></otherwise></choose>
+<out><b pos="2"/><lu>
 	    <clip pos="4" side="tl" part="lemh"/>
 	    <clip pos="4" side="tl" part="a_verb"/>
 	    <clip pos="4" side="tl" part="temps"/>
 	    <clip pos="4" side="tl" part="gen"/>
 	    <clip pos="4" side="tl" part="nbr"/>
 	    <clip pos="4" side="tl" part="lemq"/>
-	  </lu>
-	</out>
+	  </lu></out>
 	<call-macro n="f_bcond">
 	  <with-param pos="3"/>
 	</call-macro>
@@ -7352,24 +7366,21 @@
       </pattern>
       <action>    
 	<!--Cambia el verbo "haber" por la forma auxiliar , ya que la forma no auxiliar "vbhaver" en las terceras formas singulares se traduce en el diccionario por el verbo "haver-hi"-->	
-	<out>
-	  <lu>    
+	<choose><when><test><equal><clip pos="1" side="tl" part="a_past_time"/><lit-tag v="ifi_periphrastic"/></equal></test><out><lu><get-case-from pos="1"><lit v="ir"/></get-case-from><lit-tag v="vaux"/><clip pos="1" side="tl" part="a_past_person"/><clip pos="1" side="tl" part="a_past_number"/></lu><b/></out><choose><when><test><equal><case-of pos="1" side="tl" part="lemh"/><lit v="Aa"/></equal></test><modify-case><clip pos="1" side="tl" part="lemh"/><lit v="aa"/></modify-case></when></choose><out><lu><clip pos="1" side="tl" part="lemh"/><clip pos="1" side="tl" part="a_past_verb"/><lit-tag v="inf"/><clip pos="1" side="tl" part="lemq"/></lu></out></when><otherwise><out><lu>
 	    <clip pos="1" side="tl" part="lem"/>
 	    <lit-tag v="vaux"/>
 	    <clip pos="1" side="tl" part="temps"/>
 	    <clip pos="1" side="tl" part="persona"/>
 	    <clip pos="1" side="tl" part="nbr"/>
-	  </lu> 
-	  <b pos="1"/>
-	  <lu>
+	  </lu></out></otherwise></choose>
+<out><b pos="1"/><lu>
 	    <clip pos="2" side="tl" part="lemh"/>
 	    <clip pos="2" side="tl" part="a_verb"/>
 	    <clip pos="2" side="tl" part="temps"/>
 	    <clip pos="2" side="tl" part="gen"/>
 	    <clip pos="2" side="tl" part="nbr"/>
 	    <clip pos="2" side="tl" part="lemq"/>
-	  </lu>
-	</out>
+	  </lu></out>
       </action>
     </rule>
 
@@ -7522,24 +7533,21 @@
 	      <with-param pos="1"/>
 	    </call-macro>
 	    
-	    <out>	 
-	      <lu>    
+	    <choose><when><test><equal><clip pos="2" side="tl" part="a_past_time"/><lit-tag v="ifi_periphrastic"/></equal></test><out><lu><get-case-from pos="2"><lit v="ir"/></get-case-from><lit-tag v="vaux"/><clip pos="2" side="tl" part="a_past_person"/><clip pos="2" side="tl" part="a_past_number"/></lu><b/></out><choose><when><test><equal><case-of pos="2" side="tl" part="lemh"/><lit v="Aa"/></equal></test><modify-case><clip pos="2" side="tl" part="lemh"/><lit v="aa"/></modify-case></when></choose><out><lu><clip pos="2" side="tl" part="lemh"/><clip pos="2" side="tl" part="a_past_verb"/><lit-tag v="inf"/><clip pos="2" side="tl" part="lemq"/></lu></out></when><otherwise><out><lu>
 		<clip pos="2" side="tl" part="lem"/>
 		<lit-tag v="vaux"/><!--Para que traduzca "haber" como auxiliar (lo mismo que hace la regla HABER 3ª persona -->
 		<clip pos="2" side="tl" part="temps"/>
 		<clip pos="2" side="tl" part="persona"/>
 		<clip pos="2" side="tl" part="nbr"/>
-	      </lu> 
-	      <b pos="2"/>
-	      <lu>
+	      </lu></out></otherwise></choose>
+<out><b pos="2"/><lu>
 		<clip pos="3" side="tl" part="lemh"/>
 		<clip pos="3" side="tl" part="a_verb"/>
 		<clip pos="3" side="tl" part="temps"/>
 		<clip pos="3" side="tl" part="gen"/>
 		<clip pos="3" side="tl" part="nbr"/>
 		<clip pos="3" side="tl" part="lemq"/>
-	      </lu>
-	    </out>
+	      </lu></out>
 	  </when>
 	  <otherwise><!--Si no concuerdan el pronombre y el verbo, envíalo todo -->
 	    <out>
@@ -7549,24 +7557,21 @@
 	      <b pos="1"/>
 	    </out>
 	    
-	    <out> 
-	      <lu>    
+	    <choose><when><test><equal><clip pos="2" side="tl" part="a_past_time"/><lit-tag v="ifi_periphrastic"/></equal></test><out><lu><get-case-from pos="2"><lit v="ir"/></get-case-from><lit-tag v="vaux"/><clip pos="2" side="tl" part="a_past_person"/><clip pos="2" side="tl" part="a_past_number"/></lu><b/></out><choose><when><test><equal><case-of pos="2" side="tl" part="lemh"/><lit v="Aa"/></equal></test><modify-case><clip pos="2" side="tl" part="lemh"/><lit v="aa"/></modify-case></when></choose><out><lu><clip pos="2" side="tl" part="lemh"/><clip pos="2" side="tl" part="a_past_verb"/><lit-tag v="inf"/><clip pos="2" side="tl" part="lemq"/></lu></out></when><otherwise><out><lu>
 		<clip pos="2" side="tl" part="lem"/>
 		<lit-tag v="vaux"/>
 		<clip pos="2" side="tl" part="temps"/>
 		<clip pos="2" side="tl" part="persona"/>
 		<clip pos="2" side="tl" part="nbr"/>
-	      </lu> 
-	      <b pos="2"/>
-	      <lu>
+	      </lu></out></otherwise></choose>
+<out><b pos="2"/><lu>
 		<clip pos="3" side="tl" part="lemh"/>
 		<clip pos="3" side="tl" part="a_verb"/>
 		<clip pos="3" side="tl" part="temps"/>
 		<clip pos="3" side="tl" part="gen"/>
 		<clip pos="3" side="tl" part="nbr"/>
 		<clip pos="3" side="tl" part="lemq"/>
-	      </lu>
-	    </out>
+	      </lu></out>
 	  </otherwise>
 	</choose>
       </action>
@@ -7611,28 +7616,25 @@
 	<call-macro n="f_concord1">
 	  <with-param pos="2"/>
 	</call-macro>
-	<out>
-	  <lu>
+	<out><lu>
 	    <clip pos="2" side="tl" part="whole"/>
-	  </lu>
-	  <b pos="2"/>
-	  <lu>    
+	  </lu><b pos="2"/></out>
+<choose><when><test><equal><clip pos="3" side="tl" part="a_past_time"/><lit-tag v="ifi_periphrastic"/></equal></test><out><lu><get-case-from pos="3"><lit v="ir"/></get-case-from><lit-tag v="vaux"/><clip pos="3" side="tl" part="a_past_person"/><clip pos="3" side="tl" part="a_past_number"/></lu><b/></out><choose><when><test><equal><case-of pos="3" side="tl" part="lemh"/><lit v="Aa"/></equal></test><modify-case><clip pos="3" side="tl" part="lemh"/><lit v="aa"/></modify-case></when></choose><out><lu><clip pos="3" side="tl" part="lemh"/><clip pos="3" side="tl" part="a_past_verb"/><lit-tag v="inf"/><clip pos="3" side="tl" part="lemq"/></lu></out></when><otherwise><out><lu>
 	    <clip pos="3" side="tl" part="lem"/>
 	    <lit-tag v="vaux"/>
 	    <clip pos="3" side="tl" part="temps"/>
 	    <clip pos="3" side="tl" part="persona"/>
 	    <clip pos="3" side="tl" part="nbr"/>
-	  </lu> 
-	  <b pos="3"/>
-	  <lu>
+	  </lu></out></otherwise></choose>
+<out><b pos="3"/></out>
+<choose><when><test><equal><clip pos="4" side="tl" part="a_past_time"/><lit-tag v="ifi_periphrastic"/></equal></test><out><lu><get-case-from pos="4"><lit v="ir"/></get-case-from><lit-tag v="vaux"/><clip pos="4" side="tl" part="a_past_person"/><clip pos="4" side="tl" part="a_past_number"/></lu><b/></out><choose><when><test><equal><case-of pos="4" side="tl" part="lemh"/><lit v="Aa"/></equal></test><modify-case><clip pos="4" side="tl" part="lemh"/><lit v="aa"/></modify-case></when></choose><out><lu><clip pos="4" side="tl" part="lemh"/><clip pos="4" side="tl" part="a_past_verb"/><lit-tag v="inf"/><clip pos="4" side="tl" part="lemq"/></lu></out></when><otherwise><out><lu>
 	    <clip pos="4" side="tl" part="lemh"/>
 	    <clip pos="4" side="tl" part="a_verb"/>
 	    <clip pos="4" side="tl" part="temps"/>
 	    <clip pos="4" side="tl" part="gen"/>
 	    <clip pos="4" side="tl" part="nbr"/>
 	    <clip pos="4" side="tl" part="lemq"/>
-	  </lu>
-	</out>
+	  </lu></out></otherwise></choose>
       </action>
 
     </rule> 
@@ -8184,6 +8186,7 @@
     </rule>
     
     
-  </section-rules>
+  <rule><pattern><pattern-item n="past_fallback"/></pattern><action><choose><when><test><equal><clip pos="1" side="tl" part="a_past_time"/><lit-tag v="ifi_periphrastic"/></equal></test><out><lu><get-case-from pos="1"><lit v="ir"/></get-case-from><lit-tag v="vaux"/><clip pos="1" side="tl" part="a_past_person"/><clip pos="1" side="tl" part="a_past_number"/></lu><b/></out><choose><when><test><equal><case-of pos="1" side="tl" part="lemh"/><lit v="Aa"/></equal></test><modify-case><clip pos="1" side="tl" part="lemh"/><lit v="aa"/></modify-case></when></choose><out><lu><clip pos="1" side="tl" part="lemh"/><clip pos="1" side="tl" part="a_past_verb"/><lit-tag v="inf"/><clip pos="1" side="tl" part="lemq"/></lu></out></when><otherwise><out><lu><clip pos="1" side="tl" part="whole"/></lu></out></otherwise></choose></action></rule>
+</section-rules>
 
 </transfer>
