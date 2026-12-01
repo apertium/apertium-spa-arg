@@ -1,3 +1,52 @@
+1st December 2026
+* Release 1.0.0
+  * Expanded and reviewed bilingual vocabulary, using DicAra, historical
+    dictionaries and corpus frequencies, with explicit translation preferences.
+  * Improved morphological disambiguation, contextual lexical selection and
+    transfer, including negation, adubir constructions and proper names.
+  * Added optional Aragonese generation preferences (provided by apertium-arg):
+    y/e; participial and related nominal endings in -ato/-ata/-ito/-ita;
+    per/por; mas/mes; nos/mos; tos/vos; synthetic/periphrastic past;
+    short gerunds in -and/-end/-ind; short first-person plural forms.
+  * Bilingual dictionary:
+     > 31220 active entries (8051 proper-name entries).
+     > 29521 entries available for Spanish->Aragonese;
+       30338 for Aragonese->Spanish.
+     > Counts refer to XML section entries, not unique lemmas; 15 disabled
+       entries are excluded.
+  * Naive corpus coverage, measured with default preferences:
+     > Aragonese->Spanish, Common Voice (10,460 source records):
+       full source analyser 95.29%; trimmed analyser 92.59%;
+       final output 92.56%.
+     > Spanish->Aragonese, castellano.txt (10,000 source records):
+       full source analyser 99.53%; trimmed analyser 98.15%;
+       final output 98.20%.
+     > Input figures count native lexical units containing letters; output
+       figures count orthographic word tokens without *, @ or # markers.
+       These measures have different denominators. The corpora were also used
+       during development; coverage does not measure translation accuracy.
+  * Reference-based evaluation on FLORES+ devtest (1012 aligned segments,
+    Spanish/Aragonese references distributed by https://github.com/transducens/PILAR):
+     > Aragonese->Spanish: BLEU 63.27; chrF2 78.60; WER 23.79%; PER 21.04%.
+     > Spanish->Aragonese: BLEU 62.20; chrF2 79.71; WER 24.44%; PER 21.87%.
+     > Default preferences, unmarked output (-u), case-sensitive Tokenizer13a
+       for BLEU/WER/PER; SacreBLEU 2.4.3 chrF2 (character order 6, beta 2).
+       Lower WER/PER and higher chrF2 indicate closer reference matches,
+       not necessarily better semantic accuracy. The Aragonese reference was
+       initially produced with Apertium, then post-edited and reviewed.
+       Note that corpus sentences are not always direct translations.
+
+  * Testvoc OK in both directions with trimmed dictionaries and default
+    preferences: 189656 Aragonese->Spanish and 190251 Spanish->Aragonese
+    lexical readings, with zero @ and zero #.
+    Enclitic combinations and regex-only entries are outside this finite test.
+  * README includes the full multicorpus coverage summary and FLORES dev/devtest
+    results, with metric definitions and reference provenance.
+  * Main pending issues: improve contextual disambiguation, lexical selection
+    and transfer, including enclitic combinations. The Common Voice translation
+    still contains six generation-marked word occurrences in five sentences
+    with enclitics; these are counted as errors in the output coverage above.
+
 May 5, 2023
 * Release 0.6
   * Change in generated Orthography - Adapted to the official orthograpy of the Academia Aragonesa de la Lengua (https://www.academiaaragonesadelalengua.org/sites/default/files/ficheros-pdf/Ortograf%C3%ADa%20de%20l%27aragon%C3%A9s_web_an.pdf)
