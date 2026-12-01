@@ -22368,7 +22368,8 @@
 <e>       <p><l>Pèire<s n="np"/></l><r>Pèire<s n="np"/></r></p></e>
 <e>       <p><l>Pérez<s n="np"/></l><r>Pérez<s n="np"/></r></p></e>
 <e>       <p><l>Pérgamo<s n="np"/></l><r>Pérgamo<s n="np"/></r></p></e>
-<e>       <p><l>Pérsico<s n="np"/></l><r>Persico<s n="np"/></r></p></e>
+<e><p><l>golfo<b/>Pérsico<s n="np"/></l><r>Persico<s n="np"/></r></p></e>
+<e r="LR">       <p><l>Pérsico<s n="np"/></l><r>Persico<s n="np"/></r></p></e>
 
 <e>       <p><l>Pío<s n="np"/></l><r>Pío<s n="np"/></r></p></e>
 <e>       <p><l>Píramo<s n="np"/></l><r>Píramo<s n="np"/></r></p></e>
@@ -27451,6 +27452,8 @@
           group vbhaver_symbol
       ****************************** -->
 <e>       <p><l>haber<s n="vbhaver"/></l>              <r>haber<s n="vbhaver"/></r></p></e>
+<!-- Infinitive reading produced when pretransfer splits haber de. -->
+<e r="LR"><p><l>haber<s n="vblex"/><s n="inf"/></l><r>haber<s n="vbhaver"/><s n="inf"/></r></p></e>
   
 <!-- approved adjective equivalents; preserve reverse preferences. -->
 <e r="RL"><p><l>loco<s n="adj"/></l><r>fol<s n="adj"/></r></p></e>

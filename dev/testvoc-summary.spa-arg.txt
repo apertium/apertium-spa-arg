@@ -1,28 +1,30 @@
+Testvoc with lt-trim — spa-arg — 2026-12-01
+Status: PASS — Testvoc OK
+Unique lexical readings accepted by the trimmed source analyser.
+Default preferences; complete lexical pipeline from pretransfer.
+No bilingual-unknown rows filtered out.
 
-Thu May  4 09:42:57 PM UTC 2023
-===============================================
 POS	Total	Clean	With @	With #	Clean %
-vblex	368891	111353	257538	0	100
-adj	78530	15769	62761	0	100
-n	62511	13598	48911	2	100
-np	16583	8743	7838	2	100
-adv	6511	3596	2915	0	100
-vbser	1183	310	873	0	100
-pr	912	488	424	0	100
-prn	862	143	715	4	100
-det	498	241	257	0	100
-vbmod	454	378	76	0	100
-vbhaver	331	61	270	0	100
-vaux	270	0	270	0	0
-rel	257	180	77	0	100
-num	193	154	39	0	100
-cnjadv	163	126	37	0	100
-cnjsub	74	72	2	0	100
-ij	65	30	35	0	100
-cnjcoo	15	12	3	0	100
-preadv	14	7	7	0	100
-part	0	0	0	0	100
-guio	0	0	0	0	100
-cm	0	0	0	0	100
-abbr	0	0	0	0	100
-===============================================
+vblex	139328	139328	0	0	100.000000
+n	18652	18652	0	0	100.000000
+adj	18451	18451	0	0	100.000000
+np	8621	8621	0	0	100.000000
+adv	3550	3550	0	0	100.000000
+pr	467	467	0	0	100.000000
+vbmod	340	340	0	0	100.000000
+vbser	224	224	0	0	100.000000
+num	154	154	0	0	100.000000
+prn	125	125	0	0	100.000000
+cnjadv	119	119	0	0	100.000000
+det	83	83	0	0	100.000000
+vbhaver	54	54	0	0	100.000000
+ij	30	30	0	0	100.000000
+rel	30	30	0	0	100.000000
+cnjcoo	8	8	0	0	100.000000
+preadv	7	7	0	0	100.000000
+predet	5	5	0	0	100.000000
+cnjsub	3	3	0	0	100.000000
+TOTAL	190251	190251	0	0	100.000000
+
+PASS requires zero @ and zero #.
+Scope excludes enclitic combinations, regex-only entries and optional-preference matrix.
